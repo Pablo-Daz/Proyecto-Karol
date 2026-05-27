@@ -1,0 +1,51 @@
+*{
+    margin: 0%;
+}
+
+:root{
+    --Pastel: rgb(255, 221, 240);
+}
+
+body{
+    background-color: #ffffff;
+}
+
+.Titulo{
+    width: 96%;
+    height: 200px;
+    background-color: var(--Pastel);
+    color: white;
+    margin-left: 2%;
+    text-align: center;
+    box-sizing: border-box;
+    font-size: 80px;
+}
+
+.Slogan{
+    width: 80%;
+    height: 100px;
+    background-color: var(--Pastel);
+    text-align: center;
+    margin-top: 6px;
+    margin-left: 10%;
+    font-size: 50px;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--Pastel);
+    padding: 10px;
+    margin-top: 5px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
